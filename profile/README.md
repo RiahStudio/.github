@@ -11,6 +11,6 @@ Independent AI comedy and entertainment studio founded by Riah Harris — shows,
 - **[Riah Extensions](https://github.com/RiahStudio/riah-extensions)** — small readable browser extensions with minimal permissions and no telemetry
 - **[Riah Church Translate](https://riahstudio.com/churchtranslate/)** ([repo](https://github.com/RiahStudio/riah-church-translate)) — free offline live sermon subtitles and translation in 202 languages
 - **[Selah](https://riahstudio.com/selah/)** ([repo](https://github.com/RiahStudio/selah)) — Hebrew Bible cantillation marks turned into 23,206 MIDI files
-- **[The Full Toolkit](https://github.com/RiahStudio/riah-full-toolkit)** — plain-markdown playbooks and Claude Code skills for multi-agent repos
+- **[The 7 Questions Framework](https://github.com/RiahStudio/7-questions-framework)** — free design-before-code playbook and 23 plain-English patterns for AI builders ([Full Toolkit on Gumroad](https://riahstudio.gumroad.com/l/full-toolkit))
 
 Site: [riahstudio.com](https://riahstudio.com/) · [What is Riah Studio?](https://riahstudio.com/answers/what-is-riah-studio.html)
